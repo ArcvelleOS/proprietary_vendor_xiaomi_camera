@@ -1,3 +1,4 @@
+not_recovery(`
 allow platform_app app_data_file:file execute;
 allow platform_app_36 app_data_file:file execute;
 allow platform_app hal_xiaomi_camera_hwservice:hwservice_manager find;
@@ -12,3 +13,4 @@ get_prop(platform_app, vendor_fp_prop)
 get_prop(platform_app_36, vendor_fp_prop)
 get_prop(platform_app, vendor_display_prop)
 get_prop(platform_app_36, vendor_display_prop)
+')
